@@ -151,11 +151,19 @@ class Jarvis:
 
         # 2. Wake-word gate
         if not self._awaiting_command:
-            if Settings.WAKE_WORD in text_lower:
+            wake_words = [Settings.WAKE_WORD, "hey jarvis", "okay jarvis", "ok jarvis", "hi jarvis", "jarvis"]
+            found_wake_word = None
+            for w in wake_words:
+                if w in text_lower:
+                    found_wake_word = w
+                    break
+                    
+            if found_wake_word:
                 self._awaiting_command = True
                 self._wake_time = time.time()
                 # Extract command after wake word (if any)
-                after_wake = text_lower.split(Settings.WAKE_WORD, 1)[1].strip()
+                after_wake = text_lower.split(found_wake_word, 1)[1].strip()
+                after_wake = after_wake.lstrip(" ,.?!")
                 if after_wake:
                     text = after_wake
                 else:

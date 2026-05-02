@@ -33,6 +33,14 @@
     {
       "role": "assistant",
       "content": "I'm unable to process that request at the moment."
+    },
+    {
+      "role": "user",
+      "content": ", open google."
+    },
+    {
+      "role": "assistant",
+      "content": "Opening Google for you."
     }
   ]
 }

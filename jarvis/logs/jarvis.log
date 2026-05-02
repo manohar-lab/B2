@@ -3695,3 +3695,382 @@ For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St
 [2026-05-02 19:29:24] INFO     jarvis.main               | Shutting down Jarvis …
 [2026-05-02 19:29:24] INFO     audio.recorder            | Microphone recording stopped
 [2026-05-02 19:29:24] INFO     jarvis.main               | Jarvis offline.
+[2026-05-02 19:29:28] DEBUG    faster_whisper            | Compression ratio threshold is not met with temperature 0.2 (7.974359 > 2.400000)
+[2026-05-02 19:29:32] DEBUG    faster_whisper            | Compression ratio threshold is not met with temperature 0.2 (16.382979 > 2.400000)
+[2026-05-02 19:29:35] DEBUG    faster_whisper            | Compression ratio threshold is not met with temperature 0.4 (3.044776 > 2.400000)
+[2026-05-02 19:29:36] DEBUG    faster_whisper            | Compression ratio threshold is not met with temperature 0.4 (6.516129 > 2.400000)
+[2026-05-02 19:29:41] DEBUG    faster_whisper            | Reset prompt. prompt_reset_on_temperature threshold is met 0.600000 > 0.500000
+[2026-05-02 19:29:41] INFO     stt.whisper_engine        | STT -> "Hey, I'll get ready to speak. I'll understand. But I don't think I've got a good opportunity to speak. I don't get it. I don't get it. I don't get it. I don't get it. I don't get it. I don't get it. I don't get it. I don't get it."  (11.5s audio, lang_prob=1.00)
+[2026-05-02 19:29:43] DEBUG    faster_whisper            | Compression ratio threshold is not met with temperature 0.6 (8.829268 > 2.400000)
+[2026-05-02 19:29:45] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.8 (-1.936790 < -1.000000)
+[2026-05-02 19:29:47] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 1.0 (-2.848782 < -1.000000)
+[2026-05-02 19:29:47] DEBUG    faster_whisper            | Reset prompt. prompt_reset_on_temperature threshold is met 1.000000 > 0.500000
+[2026-05-02 19:29:47] INFO     stt.whisper_engine        | STT ▸ "Oh, I will do it for you. I am already paying the rent, and if I can do anything I can do it for you, they will not do it. I think it's good for me, I am not that bad. It's bad for me. It's good for me."  (11.5s audio, lang_prob=1.00)
+[2026-05-02 19:29:56] INFO     faster_whisper            | Processing audio with duration 00:10.260
+[2026-05-02 19:29:56] INFO     faster_whisper            | VAD filter removed 00:10.260 of audio
+[2026-05-02 19:29:56] DEBUG    faster_whisper            | VAD filter kept the following audio segments: 
+[2026-05-02 19:29:56] INFO     faster_whisper            | Processing audio with duration 00:10.500
+[2026-05-02 19:29:56] INFO     faster_whisper            | VAD filter removed 00:10.500 of audio
+[2026-05-02 19:29:56] DEBUG    faster_whisper            | VAD filter kept the following audio segments: 
+[2026-05-02 19:30:30] INFO     faster_whisper            | Processing audio with duration 00:05.580
+[2026-05-02 19:30:30] INFO     faster_whisper            | Processing audio with duration 00:05.580
+[2026-05-02 19:30:30] INFO     faster_whisper            | VAD filter removed 00:05.580 of audio
+[2026-05-02 19:30:30] DEBUG    faster_whisper            | VAD filter kept the following audio segments: 
+[2026-05-02 19:30:30] INFO     faster_whisper            | VAD filter removed 00:05.580 of audio
+[2026-05-02 19:30:30] DEBUG    faster_whisper            | VAD filter kept the following audio segments: 
+[2026-05-02 19:30:45] INFO     faster_whisper            | Processing audio with duration 00:04.680
+[2026-05-02 19:30:45] INFO     faster_whisper            | Processing audio with duration 00:04.710
+[2026-05-02 19:30:45] INFO     faster_whisper            | VAD filter removed 00:00.000 of audio
+[2026-05-02 19:30:45] DEBUG    faster_whisper            | VAD filter kept the following audio segments: [00:00.000 -> 00:04.680]
+[2026-05-02 19:30:45] DEBUG    faster_whisper            | Processing segment at 00:00.000
+[2026-05-02 19:30:45] INFO     faster_whisper            | VAD filter removed 00:00.000 of audio
+[2026-05-02 19:30:45] DEBUG    faster_whisper            | VAD filter kept the following audio segments: [00:00.000 -> 00:04.710]
+[2026-05-02 19:30:45] DEBUG    faster_whisper            | Processing segment at 00:00.000
+[2026-05-02 19:30:49] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.0 (-1.214411 < -1.000000)
+[2026-05-02 19:30:49] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.0 (-1.107437 < -1.000000)
+[2026-05-02 19:30:50] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.2 (-1.278716 < -1.000000)
+[2026-05-02 19:30:51] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.2 (-1.059538 < -1.000000)
+[2026-05-02 19:30:51] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.4 (-1.474326 < -1.000000)
+[2026-05-02 19:30:53] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.6 (-1.739249 < -1.000000)
+[2026-05-02 19:30:53] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.4 (-1.234503 < -1.000000)
+[2026-05-02 19:30:54] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.8 (-2.790533 < -1.000000)
+[2026-05-02 19:30:54] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.6 (-1.516953 < -1.000000)
+[2026-05-02 19:30:56] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 1.0 (-2.132327 < -1.000000)
+[2026-05-02 19:30:56] DEBUG    faster_whisper            | Reset prompt. prompt_reset_on_temperature threshold is met 1.000000 > 0.500000
+[2026-05-02 19:30:56] INFO     stt.whisper_engine        | STT -> "The original is not a gittka man."  (4.7s audio, lang_prob=1.00)
+[2026-05-02 19:30:56] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.8 (-1.946095 < -1.000000)
+[2026-05-02 19:30:57] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 1.0 (-2.298355 < -1.000000)
+[2026-05-02 19:30:57] DEBUG    faster_whisper            | Reset prompt. prompt_reset_on_temperature threshold is met 1.000000 > 0.500000
+[2026-05-02 19:30:57] INFO     stt.whisper_engine        | STT ▸ "No, the origins are spilling, right? The origins are not a gitka mananthapurtaitha, though."  (4.7s audio, lang_prob=1.00)
+[2026-05-02 19:31:17] INFO     faster_whisper            | Processing audio with duration 00:11.010
+[2026-05-02 19:31:17] INFO     faster_whisper            | Processing audio with duration 00:11.010
+[2026-05-02 19:31:17] INFO     faster_whisper            | VAD filter removed 00:11.010 of audio
+[2026-05-02 19:31:17] DEBUG    faster_whisper            | VAD filter kept the following audio segments: 
+[2026-05-02 19:31:17] INFO     faster_whisper            | VAD filter removed 00:11.010 of audio
+[2026-05-02 19:31:17] DEBUG    faster_whisper            | VAD filter kept the following audio segments: 
+[2026-05-02 19:31:51] INFO     faster_whisper            | Processing audio with duration 00:03.450
+[2026-05-02 19:31:51] INFO     faster_whisper            | VAD filter removed 00:03.450 of audio
+[2026-05-02 19:31:51] DEBUG    faster_whisper            | VAD filter kept the following audio segments: 
+[2026-05-02 19:32:37] INFO     faster_whisper            | Processing audio with duration 00:11.340
+[2026-05-02 19:32:37] INFO     faster_whisper            | VAD filter removed 00:11.340 of audio
+[2026-05-02 19:32:37] DEBUG    faster_whisper            | VAD filter kept the following audio segments: 
+[2026-05-02 19:32:38] INFO     faster_whisper            | Processing audio with duration 00:11.520
+[2026-05-02 19:32:38] INFO     faster_whisper            | VAD filter removed 00:11.520 of audio
+[2026-05-02 19:32:38] DEBUG    faster_whisper            | VAD filter kept the following audio segments: 
+[2026-05-02 19:32:53] INFO     faster_whisper            | Processing audio with duration 00:11.430
+[2026-05-02 19:32:53] INFO     faster_whisper            | VAD filter removed 00:11.430 of audio
+[2026-05-02 19:32:53] DEBUG    faster_whisper            | VAD filter kept the following audio segments: 
+[2026-05-02 19:33:00] INFO     faster_whisper            | Processing audio with duration 00:11.520
+[2026-05-02 19:33:00] INFO     faster_whisper            | VAD filter removed 00:11.520 of audio
+[2026-05-02 19:33:00] DEBUG    faster_whisper            | VAD filter kept the following audio segments: 
+[2026-05-02 19:33:21] INFO     faster_whisper            | Processing audio with duration 00:11.490
+[2026-05-02 19:33:21] INFO     faster_whisper            | Processing audio with duration 00:11.490
+[2026-05-02 19:33:22] INFO     faster_whisper            | VAD filter removed 00:07.378 of audio
+[2026-05-02 19:33:22] DEBUG    faster_whisper            | VAD filter kept the following audio segments: [00:00.000 -> 00:04.112]
+[2026-05-02 19:33:22] INFO     faster_whisper            | VAD filter removed 00:07.346 of audio
+[2026-05-02 19:33:22] DEBUG    faster_whisper            | VAD filter kept the following audio segments: [00:00.000 -> 00:04.144]
+[2026-05-02 19:33:22] DEBUG    faster_whisper            | Processing segment at 00:00.000
+[2026-05-02 19:33:22] DEBUG    faster_whisper            | Processing segment at 00:00.000
+[2026-05-02 19:33:26] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.0 (-1.269445 < -1.000000)
+[2026-05-02 19:33:26] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.0 (-1.216341 < -1.000000)
+[2026-05-02 19:33:28] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.2 (-1.388896 < -1.000000)
+[2026-05-02 19:33:30] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.4 (-1.246812 < -1.000000)
+[2026-05-02 19:33:32] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.6 (-1.404902 < -1.000000)
+[2026-05-02 19:33:33] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.8 (-2.285782 < -1.000000)
+[2026-05-02 19:33:35] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 1.0 (-3.435319 < -1.000000)
+[2026-05-02 19:33:35] DEBUG    faster_whisper            | Reset prompt. prompt_reset_on_temperature threshold is met 1.000000 > 0.500000
+[2026-05-02 19:33:35] INFO     stt.whisper_engine        | STT ▸ "And then again, kill your weapon. And get dignity or act like that. You are going to have no idea."  (11.5s audio, lang_prob=1.00)
+[2026-05-02 19:33:36] DEBUG    faster_whisper            | Compression ratio threshold is not met with temperature 0.2 (13.897059 > 2.400000)
+[2026-05-02 19:33:37] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.4 (-1.537244 < -1.000000)
+[2026-05-02 19:33:38] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.6 (-1.927405 < -1.000000)
+[2026-05-02 19:33:39] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.8 (-1.843440 < -1.000000)
+[2026-05-02 19:33:40] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 1.0 (-2.908465 < -1.000000)
+[2026-05-02 19:33:40] DEBUG    faster_whisper            | Reset prompt. prompt_reset_on_temperature threshold is met 1.000000 > 0.500000
+[2026-05-02 19:33:40] INFO     stt.whisper_engine        | STT -> "and then kill you in the cap and then kill you in the cap and then kill you"  (11.5s audio, lang_prob=1.00)
+[2026-05-02 19:33:45] INFO     faster_whisper            | Processing audio with duration 00:03.510
+[2026-05-02 19:33:45] INFO     faster_whisper            | Processing audio with duration 00:03.540
+[2026-05-02 19:33:45] INFO     faster_whisper            | VAD filter removed 00:00.000 of audio
+[2026-05-02 19:33:45] DEBUG    faster_whisper            | VAD filter kept the following audio segments: [00:00.000 -> 00:03.510]
+[2026-05-02 19:33:45] INFO     faster_whisper            | VAD filter removed 00:00.000 of audio
+[2026-05-02 19:33:45] DEBUG    faster_whisper            | VAD filter kept the following audio segments: [00:00.000 -> 00:03.540]
+[2026-05-02 19:33:45] DEBUG    faster_whisper            | Processing segment at 00:00.000
+[2026-05-02 19:33:45] DEBUG    faster_whisper            | Processing segment at 00:00.000
+[2026-05-02 19:33:48] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.0 (-1.111918 < -1.000000)
+[2026-05-02 19:33:48] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.0 (-1.283385 < -1.000000)
+[2026-05-02 19:33:48] DEBUG    faster_whisper            | No speech threshold is met (0.653608 > 0.600000)
+[2026-05-02 19:33:48] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.2 (-1.533834 < -1.000000)
+[2026-05-02 19:33:49] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.4 (-1.402447 < -1.000000)
+[2026-05-02 19:33:50] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.6 (-1.605513 < -1.000000)
+[2026-05-02 19:33:50] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.8 (-1.952055 < -1.000000)
+[2026-05-02 19:33:51] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 1.0 (-2.106063 < -1.000000)
+[2026-05-02 19:33:51] DEBUG    faster_whisper            | Reset prompt. prompt_reset_on_temperature threshold is met 1.000000 > 0.500000
+[2026-05-02 19:33:51] INFO     stt.whisper_engine        | STT ▸ "I don't know what I'm talking about."  (3.5s audio, lang_prob=1.00)
+[2026-05-02 19:34:03] INFO     faster_whisper            | Processing audio with duration 00:11.310
+[2026-05-02 19:34:03] INFO     faster_whisper            | VAD filter removed 00:04.048 of audio
+[2026-05-02 19:34:03] DEBUG    faster_whisper            | VAD filter kept the following audio segments: [00:02.160 -> 00:04.624], [00:06.512 -> 00:11.310]
+[2026-05-02 19:34:03] DEBUG    faster_whisper            | Processing segment at 00:00.000
+[2026-05-02 19:34:05] INFO     stt.whisper_engine        | STT ▸ "Hi, can you open your YouTube?"  (11.3s audio, lang_prob=1.00)
+[2026-05-02 19:34:19] INFO     faster_whisper            | Processing audio with duration 00:03.270
+[2026-05-02 19:34:19] INFO     faster_whisper            | VAD filter removed 00:00.000 of audio
+[2026-05-02 19:34:19] DEBUG    faster_whisper            | VAD filter kept the following audio segments: [00:00.000 -> 00:03.270]
+[2026-05-02 19:34:19] DEBUG    faster_whisper            | Processing segment at 00:00.000
+[2026-05-02 19:34:22] INFO     stt.whisper_engine        | STT ▸ "And that is the point that is happening."  (3.3s audio, lang_prob=1.00)
+[2026-05-02 19:34:24] INFO     faster_whisper            | Processing audio with duration 00:08.370
+[2026-05-02 19:34:24] INFO     faster_whisper            | VAD filter removed 00:00.000 of audio
+[2026-05-02 19:34:24] DEBUG    faster_whisper            | VAD filter kept the following audio segments: [00:00.000 -> 00:08.370]
+[2026-05-02 19:34:24] DEBUG    faster_whisper            | Processing segment at 00:00.000
+[2026-05-02 19:34:27] INFO     stt.whisper_engine        | STT -> "That is the point that is happening. I think it will be something."  (8.4s audio, lang_prob=1.00)
+[2026-05-02 19:34:45] INFO     faster_whisper            | Processing audio with duration 00:04.020
+[2026-05-02 19:34:45] INFO     faster_whisper            | Processing audio with duration 00:04.050
+[2026-05-02 19:34:45] INFO     faster_whisper            | VAD filter removed 00:01.552 of audio
+[2026-05-02 19:34:45] DEBUG    faster_whisper            | VAD filter kept the following audio segments: [00:01.552 -> 00:04.020]
+[2026-05-02 19:34:45] DEBUG    faster_whisper            | Processing segment at 00:00.000
+[2026-05-02 19:34:45] INFO     faster_whisper            | VAD filter removed 00:01.552 of audio
+[2026-05-02 19:34:45] DEBUG    faster_whisper            | VAD filter kept the following audio segments: [00:01.552 -> 00:04.050]
+[2026-05-02 19:34:45] DEBUG    faster_whisper            | Processing segment at 00:00.000
+[2026-05-02 19:34:49] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.0 (-1.115268 < -1.000000)
+[2026-05-02 19:34:49] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.0 (-1.236159 < -1.000000)
+[2026-05-02 19:34:50] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.2 (-1.102312 < -1.000000)
+[2026-05-02 19:34:50] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.2 (-1.197148 < -1.000000)
+[2026-05-02 19:34:51] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.4 (-1.082443 < -1.000000)
+[2026-05-02 19:34:51] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.4 (-1.302203 < -1.000000)
+[2026-05-02 19:34:52] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.6 (-1.550114 < -1.000000)
+[2026-05-02 19:34:53] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.6 (-1.392485 < -1.000000)
+[2026-05-02 19:34:53] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.8 (-1.304680 < -1.000000)
+[2026-05-02 19:34:54] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 1.0 (-3.817880 < -1.000000)
+[2026-05-02 19:34:54] DEBUG    faster_whisper            | Reset prompt. prompt_reset_on_temperature threshold is met 1.000000 > 0.500000
+[2026-05-02 19:34:54] INFO     stt.whisper_engine        | STT -> "I'm gonna tie it to the right."  (4.0s audio, lang_prob=1.00)
+[2026-05-02 19:34:55] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.8 (-1.731191 < -1.000000)
+[2026-05-02 19:34:56] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 1.0 (-3.624945 < -1.000000)
+[2026-05-02 19:34:56] DEBUG    faster_whisper            | Reset prompt. prompt_reset_on_temperature threshold is met 1.000000 > 0.500000
+[2026-05-02 19:34:56] INFO     stt.whisper_engine        | STT ▸ "I'm gonna tie it up a little bit."  (4.0s audio, lang_prob=1.00)
+[2026-05-02 19:35:04] INFO     faster_whisper            | Processing audio with duration 00:02.580
+[2026-05-02 19:35:04] INFO     faster_whisper            | VAD filter removed 00:00.000 of audio
+[2026-05-02 19:35:04] DEBUG    faster_whisper            | VAD filter kept the following audio segments: [00:00.000 -> 00:02.580]
+[2026-05-02 19:35:04] DEBUG    faster_whisper            | Processing segment at 00:00.000
+[2026-05-02 19:35:06] INFO     faster_whisper            | Processing audio with duration 00:08.970
+[2026-05-02 19:35:06] INFO     faster_whisper            | VAD filter removed 00:03.690 of audio
+[2026-05-02 19:35:06] DEBUG    faster_whisper            | VAD filter kept the following audio segments: [00:01.488 -> 00:06.768]
+[2026-05-02 19:35:06] DEBUG    faster_whisper            | Processing segment at 00:00.000
+[2026-05-02 19:35:08] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.0 (-1.340380 < -1.000000)
+[2026-05-02 19:35:09] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.2 (-1.521924 < -1.000000)
+[2026-05-02 19:35:09] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.0 (-1.396651 < -1.000000)
+[2026-05-02 19:35:10] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.4 (-1.419652 < -1.000000)
+[2026-05-02 19:35:11] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.6 (-1.954471 < -1.000000)
+[2026-05-02 19:35:12] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.8 (-2.098179 < -1.000000)
+[2026-05-02 19:35:13] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 1.0 (-3.554174 < -1.000000)
+[2026-05-02 19:35:13] DEBUG    faster_whisper            | Reset prompt. prompt_reset_on_temperature threshold is met 1.000000 > 0.500000
+[2026-05-02 19:35:13] INFO     stt.whisper_engine        | STT ▸ "in plain water. Right there."  (2.6s audio, lang_prob=1.00)
+[2026-05-02 19:35:15] DEBUG    faster_whisper            | Compression ratio threshold is not met with temperature 0.2 (19.128205 > 2.400000)
+[2026-05-02 19:35:16] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.4 (-1.699586 < -1.000000)
+[2026-05-02 19:36:40] WARNING  audio.vad                 | webrtcvad not installed. Falling back to simple energy-based VAD.
+[2026-05-02 19:36:54] INFO     jarvis.main               | ============================================================
+[2026-05-02 19:36:54] INFO     jarvis.main               |   JARVIS initialising ...
+[2026-05-02 19:36:54] INFO     jarvis.main               | ============================================================
+[2026-05-02 19:36:55] INFO     stt.whisper_engine        | Loading Whisper model 'base' (device=cpu, compute=int8) …
+[2026-05-02 19:36:55] DEBUG    httpcore.connection       | connect_tcp.started host='huggingface.co' port=443 local_address=None timeout=None socket_options=None
+[2026-05-02 19:36:55] DEBUG    httpcore.connection       | connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001D931E8E6F0>
+[2026-05-02 19:36:55] DEBUG    httpcore.connection       | start_tls.started ssl_context=<ssl.SSLContext object at 0x000001D9320242D0> server_hostname='huggingface.co' timeout=None
+[2026-05-02 19:36:55] DEBUG    httpcore.connection       | start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001D932037530>
+[2026-05-02 19:36:55] DEBUG    httpcore.http11           | send_request_headers.started request=<Request [b'GET']>
+[2026-05-02 19:36:55] DEBUG    httpcore.http11           | send_request_headers.complete
+[2026-05-02 19:36:55] DEBUG    httpcore.http11           | send_request_body.started request=<Request [b'GET']>
+[2026-05-02 19:36:55] DEBUG    httpcore.http11           | send_request_body.complete
+[2026-05-02 19:36:55] DEBUG    httpcore.http11           | receive_response_headers.started request=<Request [b'GET']>
+[2026-05-02 19:36:56] DEBUG    httpcore.http11           | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sat, 02 May 2026 14:06:57 GMT'), (b'content-encoding', b'gzip'), (b'ETag', b'W/"82f-fcT9H0O8kCgiB1lGZYWP2dKPUZ4"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-69f60501-4358c4de2a4e4aa03325784c;827e2fcc-8ce9-4b24-b13f-e82ce7d1fab2'), (b'RateLimit', b'"api";r=493;t=59'), (b'RateLimit-Policy', b'"fixed window";"api";q=500;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'vary', b'Accept-Encoding'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash'), (b'X-Cache', b'Miss from cloudfront'), (b'Via', b'1.1 303e917d845d3965f206781fd60fa0d4.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'BLR50-P4'), (b'X-Amz-Cf-Id', b'F4CN2VPV0x6kacqEs3G_O9i3ST9PM4XiDGBOQlm073nDhtMdOeslFQ==')])
+[2026-05-02 19:36:56] INFO     httpx                     | HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-base/revision/main "HTTP/1.1 200 OK"
+[2026-05-02 19:36:56] DEBUG    httpcore.http11           | receive_response_body.started request=<Request [b'GET']>
+[2026-05-02 19:36:56] DEBUG    httpcore.http11           | receive_response_body.complete
+[2026-05-02 19:36:56] DEBUG    httpcore.http11           | response_closed.started
+[2026-05-02 19:36:56] DEBUG    httpcore.http11           | response_closed.complete
+[2026-05-02 19:36:56] INFO     stt.whisper_engine        | Whisper model ready
+[2026-05-02 19:36:57] INFO     brain.memory              | Memory loaded from C:\New folder\B2\jarvis\data\memory.json
+[2026-05-02 19:36:58] INFO     brain.llm_router          | OpenAI client initialised (model=gpt-4o-mini)
+[2026-05-02 19:36:58] INFO     jarvis.main               | All subsystems ready
+[2026-05-02 19:36:58] DEBUG    asyncio                   | Using proactor: IocpProactor
+[2026-05-02 19:36:58] INFO     audio.recorder            | Using microphone: Headset (Boult Audio Airbass Ha
+[2026-05-02 19:36:58] INFO     audio.recorder            | Microphone recording started  (16000 Hz, chunk=480)
+[2026-05-02 19:36:58] INFO     jarvis.main               | [MIC] Jarvis is online. Say "hey jarvis" to begin.
+[2026-05-02 19:37:10] INFO     faster_whisper            | Processing audio with duration 00:08.370
+[2026-05-02 19:37:10] INFO     faster_whisper            | VAD filter removed 00:04.898 of audio
+[2026-05-02 19:37:10] DEBUG    faster_whisper            | VAD filter kept the following audio segments: [00:00.000 -> 00:03.472]
+[2026-05-02 19:37:10] DEBUG    faster_whisper            | Processing segment at 00:00.000
+[2026-05-02 19:37:12] INFO     stt.whisper_engine        | STT -> "Hey Jarvis, open Google."  (8.4s audio, lang_prob=1.00)
+[2026-05-02 19:37:12] INFO     jarvis.main               | Command: ", open google."
+[2026-05-02 19:37:12] INFO     brain.intent_classifier   | Intent -> web_action  (matched 'open google')
+[2026-05-02 19:37:12] INFO     actions.web_actions       | Opened Google → https://www.google.com
+[2026-05-02 19:37:12] INFO     jarvis.main               | Response: "Opening Google for you."
+[2026-05-02 19:37:12] INFO     tts.edge_tts_engine       | TTS -> synthesizing 23 chars with voice en-IN-NeerjaNeural
+[2026-05-02 19:37:22] INFO     jarvis.main               | Wake-word timeout — returning to idle
+[2026-05-02 19:37:25] INFO     faster_whisper            | Processing audio with duration 00:11.100
+[2026-05-02 19:37:25] INFO     faster_whisper            | VAD filter removed 00:02.688 of audio
+[2026-05-02 19:37:25] DEBUG    faster_whisper            | VAD filter kept the following audio segments: [00:00.000 -> 00:01.776], [00:04.464 -> 00:11.100]
+[2026-05-02 19:37:25] DEBUG    faster_whisper            | Processing segment at 00:00.000
+[2026-05-02 19:37:27] INFO     stt.whisper_engine        | STT -> "We hope on either of us is our miss in Google search for the first 24."  (11.1s audio, lang_prob=1.00)
+[2026-05-02 19:38:12] INFO     faster_whisper            | Processing audio with duration 00:01.830
+[2026-05-02 19:38:12] INFO     faster_whisper            | VAD filter removed 00:01.830 of audio
+[2026-05-02 19:38:12] DEBUG    faster_whisper            | VAD filter kept the following audio segments: 
+[2026-05-02 19:38:19] INFO     jarvis.main               | KeyboardInterrupt — exiting
+[2026-05-02 19:38:20] DEBUG    httpcore.connection       | close.started
+[2026-05-02 19:38:20] DEBUG    httpcore.connection       | close.complete
+[2026-05-02 19:44:18] INFO     jarvis.main               | ============================================================
+[2026-05-02 19:44:18] INFO     jarvis.main               |   JARVIS initialising ...
+[2026-05-02 19:44:18] INFO     jarvis.main               | ============================================================
+[2026-05-02 19:44:19] INFO     stt.whisper_engine        | Loading Whisper model 'base' (device=cpu, compute=int8) …
+[2026-05-02 19:44:20] DEBUG    httpcore.connection       | connect_tcp.started host='huggingface.co' port=443 local_address=None timeout=None socket_options=None
+[2026-05-02 19:44:20] DEBUG    httpcore.connection       | connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000206EF18A600>
+[2026-05-02 19:44:20] DEBUG    httpcore.connection       | start_tls.started ssl_context=<ssl.SSLContext object at 0x00000206EF814650> server_hostname='huggingface.co' timeout=None
+[2026-05-02 19:44:20] DEBUG    httpcore.connection       | start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000206EF8275F0>
+[2026-05-02 19:44:20] DEBUG    httpcore.http11           | send_request_headers.started request=<Request [b'GET']>
+[2026-05-02 19:44:20] DEBUG    httpcore.http11           | send_request_headers.complete
+[2026-05-02 19:44:20] DEBUG    httpcore.http11           | send_request_body.started request=<Request [b'GET']>
+[2026-05-02 19:44:20] DEBUG    httpcore.http11           | send_request_body.complete
+[2026-05-02 19:44:20] DEBUG    httpcore.http11           | receive_response_headers.started request=<Request [b'GET']>
+[2026-05-02 19:44:21] DEBUG    httpcore.http11           | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sat, 02 May 2026 14:14:22 GMT'), (b'content-encoding', b'gzip'), (b'ETag', b'W/"82f-fcT9H0O8kCgiB1lGZYWP2dKPUZ4"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-69f606be-4a42107c42159b3351ecea62;7e78fbe3-ea1f-4254-9c91-9fa3cff990d0'), (b'RateLimit', b'"api";r=480;t=214'), (b'RateLimit-Policy', b'"fixed window";"api";q=500;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'vary', b'Accept-Encoding'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash'), (b'X-Cache', b'Miss from cloudfront'), (b'Via', b'1.1 e97a1ac424196b355214d47c2768b37c.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'ORD56-P7'), (b'X-Amz-Cf-Id', b'MzlU47RpxNzA8cy2iGSAN1VP4BLau5R8Jp3QBXXMFefX8GakuetXvA==')])
+[2026-05-02 19:44:21] INFO     httpx                     | HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-base/revision/main "HTTP/1.1 200 OK"
+[2026-05-02 19:44:21] DEBUG    httpcore.http11           | receive_response_body.started request=<Request [b'GET']>
+[2026-05-02 19:44:21] DEBUG    httpcore.http11           | receive_response_body.complete
+[2026-05-02 19:44:21] DEBUG    httpcore.http11           | response_closed.started
+[2026-05-02 19:44:21] DEBUG    httpcore.http11           | response_closed.complete
+[2026-05-02 19:44:22] INFO     stt.whisper_engine        | Whisper model ready
+[2026-05-02 19:44:22] INFO     brain.memory              | Memory loaded from C:\New folder\B2\jarvis\data\memory.json
+[2026-05-02 19:44:23] INFO     brain.llm_router          | OpenAI client initialised (model=gpt-4o-mini)
+[2026-05-02 19:44:23] INFO     jarvis.main               | All subsystems ready
+[2026-05-02 19:44:23] DEBUG    asyncio                   | Using proactor: IocpProactor
+[2026-05-02 19:44:23] INFO     audio.recorder            | Using microphone: Headset (Boult Audio Airbass Ha
+[2026-05-02 19:44:23] INFO     audio.recorder            | Microphone recording started  (16000 Hz, chunk=480)
+[2026-05-02 19:44:23] INFO     jarvis.main               | [MIC] Jarvis is online. Say "hey jarvis" to begin.
+[2026-05-02 19:44:28] INFO     faster_whisper            | Processing audio with duration 00:02.370
+[2026-05-02 19:44:28] INFO     faster_whisper            | VAD filter removed 00:00.000 of audio
+[2026-05-02 19:44:28] DEBUG    faster_whisper            | VAD filter kept the following audio segments: [00:00.000 -> 00:02.370]
+[2026-05-02 19:44:28] DEBUG    faster_whisper            | Processing segment at 00:00.000
+[2026-05-02 19:44:30] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.0 (-1.261716 < -1.000000)
+[2026-05-02 19:44:31] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.2 (-1.311583 < -1.000000)
+[2026-05-02 19:44:31] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.4 (-1.438380 < -1.000000)
+[2026-05-02 19:44:32] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.6 (-1.052977 < -1.000000)
+[2026-05-02 19:44:32] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.8 (-1.232800 < -1.000000)
+[2026-05-02 19:44:33] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 1.0 (-1.206198 < -1.000000)
+[2026-05-02 19:44:33] DEBUG    faster_whisper            | Reset prompt. prompt_reset_on_temperature threshold is met 1.000000 > 0.500000
+[2026-05-02 19:44:33] INFO     stt.whisper_engine        | STT -> "It's our wish."  (2.4s audio, lang_prob=1.00)
+[2026-05-02 19:44:35] INFO     faster_whisper            | Processing audio with duration 00:02.520
+[2026-05-02 19:44:35] INFO     faster_whisper            | VAD filter removed 00:00.000 of audio
+[2026-05-02 19:44:35] DEBUG    faster_whisper            | VAD filter kept the following audio segments: [00:00.000 -> 00:02.520]
+[2026-05-02 19:44:35] DEBUG    faster_whisper            | Processing segment at 00:00.000
+[2026-05-02 19:44:37] INFO     stt.whisper_engine        | STT -> "and you are talking."  (2.5s audio, lang_prob=1.00)
+[2026-05-02 19:44:38] INFO     faster_whisper            | Processing audio with duration 00:01.800
+[2026-05-02 19:44:38] INFO     faster_whisper            | VAD filter removed 00:01.800 of audio
+[2026-05-02 19:44:38] DEBUG    faster_whisper            | VAD filter kept the following audio segments: 
+[2026-05-02 19:44:44] INFO     faster_whisper            | Processing audio with duration 00:02.490
+[2026-05-02 19:44:44] INFO     faster_whisper            | VAD filter removed 00:02.490 of audio
+[2026-05-02 19:44:44] DEBUG    faster_whisper            | VAD filter kept the following audio segments: 
+[2026-05-02 19:44:50] INFO     faster_whisper            | Processing audio with duration 00:03.750
+[2026-05-02 19:44:50] INFO     faster_whisper            | VAD filter removed 00:02.326 of audio
+[2026-05-02 19:44:50] DEBUG    faster_whisper            | VAD filter kept the following audio segments: [00:00.000 -> 00:01.424]
+[2026-05-02 19:44:50] DEBUG    faster_whisper            | Processing segment at 00:00.000
+[2026-05-02 19:44:52] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.0 (-1.179675 < -1.000000)
+[2026-05-02 19:44:53] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.2 (-1.841624 < -1.000000)
+[2026-05-02 19:44:53] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.4 (-1.134180 < -1.000000)
+[2026-05-02 19:44:54] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.6 (-1.134180 < -1.000000)
+[2026-05-02 19:44:54] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.8 (-1.314565 < -1.000000)
+[2026-05-02 19:44:55] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 1.0 (-3.811335 < -1.000000)
+[2026-05-02 19:44:55] DEBUG    faster_whisper            | Reset prompt. prompt_reset_on_temperature threshold is met 1.000000 > 0.500000
+[2026-05-02 19:44:55] INFO     stt.whisper_engine        | STT -> "Okay, Jarvis."  (3.8s audio, lang_prob=1.00)
+[2026-05-02 19:44:55] INFO     faster_whisper            | Processing audio with duration 00:04.230
+[2026-05-02 19:44:55] INFO     faster_whisper            | VAD filter removed 00:00.000 of audio
+[2026-05-02 19:44:55] DEBUG    faster_whisper            | VAD filter kept the following audio segments: [00:00.000 -> 00:04.230]
+[2026-05-02 19:44:55] DEBUG    faster_whisper            | Processing segment at 00:00.000
+[2026-05-02 19:44:57] INFO     stt.whisper_engine        | STT -> "Go to Google Chrome and open your top."  (4.2s audio, lang_prob=1.00)
+[2026-05-02 19:45:04] INFO     faster_whisper            | Processing audio with duration 00:04.980
+[2026-05-02 19:45:04] INFO     faster_whisper            | VAD filter removed 00:03.844 of audio
+[2026-05-02 19:45:04] DEBUG    faster_whisper            | VAD filter kept the following audio segments: [00:00.000 -> 00:01.136]
+[2026-05-02 19:45:04] DEBUG    faster_whisper            | Processing segment at 00:00.000
+[2026-05-02 19:45:06] INFO     stt.whisper_engine        | STT -> "and that is it."  (5.0s audio, lang_prob=1.00)
+[2026-05-02 19:45:21] INFO     faster_whisper            | Processing audio with duration 00:15.990
+[2026-05-02 19:45:21] INFO     faster_whisper            | VAD filter removed 00:06.022 of audio
+[2026-05-02 19:45:21] DEBUG    faster_whisper            | VAD filter kept the following audio segments: [00:00.000 -> 00:07.152], [00:09.072 -> 00:11.888]
+[2026-05-02 19:45:21] DEBUG    faster_whisper            | Processing segment at 00:00.000
+[2026-05-02 19:45:23] INFO     stt.whisper_engine        | STT -> "Go to you, go to go and open you to a guy. Go to go, go and open your top and down."  (16.0s audio, lang_prob=1.00)
+[2026-05-02 19:45:27] INFO     faster_whisper            | Processing audio with duration 00:02.850
+[2026-05-02 19:45:27] INFO     faster_whisper            | VAD filter removed 00:01.714 of audio
+[2026-05-02 19:45:27] DEBUG    faster_whisper            | VAD filter kept the following audio segments: [00:00.000 -> 00:01.136]
+[2026-05-02 19:45:27] DEBUG    faster_whisper            | Processing segment at 00:00.000
+[2026-05-02 19:45:29] INFO     jarvis.main               | KeyboardInterrupt — exiting
+[2026-05-02 19:45:29] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.0 (-1.165697 < -1.000000)
+[2026-05-02 19:45:29] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.2 (-1.129274 < -1.000000)
+[2026-05-02 19:45:30] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.4 (-1.213807 < -1.000000)
+[2026-05-02 19:45:31] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.6 (-1.700052 < -1.000000)
+[2026-05-02 19:45:31] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.8 (-1.213807 < -1.000000)
+[2026-05-02 19:45:32] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 1.0 (-2.197010 < -1.000000)
+[2026-05-02 19:45:32] DEBUG    faster_whisper            | Reset prompt. prompt_reset_on_temperature threshold is met 1.000000 > 0.500000
+[2026-05-02 19:45:32] INFO     stt.whisper_engine        | STT -> "Is that yours?"  (2.9s audio, lang_prob=1.00)
+[2026-05-02 19:45:32] DEBUG    httpcore.connection       | close.started
+[2026-05-02 19:45:32] DEBUG    httpcore.connection       | close.complete
+[2026-05-02 19:45:32] INFO     jarvis.main               | Shutting down Jarvis …
+[2026-05-02 19:45:32] INFO     audio.recorder            | Microphone recording stopped
+[2026-05-02 19:45:32] INFO     jarvis.main               | Jarvis offline.
+[2026-05-02 19:52:03] INFO     jarvis.main               | ============================================================
+[2026-05-02 19:52:03] INFO     jarvis.main               |   JARVIS initialising ...
+[2026-05-02 19:52:03] INFO     jarvis.main               | ============================================================
+[2026-05-02 19:52:04] INFO     stt.whisper_engine        | Loading Whisper model 'base' (device=cpu, compute=int8) …
+[2026-05-02 19:52:05] DEBUG    httpcore.connection       | connect_tcp.started host='huggingface.co' port=443 local_address=None timeout=None socket_options=None
+[2026-05-02 19:52:05] DEBUG    httpcore.connection       | connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001B794FD2630>
+[2026-05-02 19:52:05] DEBUG    httpcore.connection       | start_tls.started ssl_context=<ssl.SSLContext object at 0x000001B794F886D0> server_hostname='huggingface.co' timeout=None
+[2026-05-02 19:52:05] DEBUG    httpcore.connection       | start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000001B794B3F830>
+[2026-05-02 19:52:05] DEBUG    httpcore.http11           | send_request_headers.started request=<Request [b'GET']>
+[2026-05-02 19:52:05] DEBUG    httpcore.http11           | send_request_headers.complete
+[2026-05-02 19:52:05] DEBUG    httpcore.http11           | send_request_body.started request=<Request [b'GET']>
+[2026-05-02 19:52:05] DEBUG    httpcore.http11           | send_request_body.complete
+[2026-05-02 19:52:05] DEBUG    httpcore.http11           | receive_response_headers.started request=<Request [b'GET']>
+[2026-05-02 19:52:05] DEBUG    httpcore.http11           | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sat, 02 May 2026 14:22:06 GMT'), (b'content-encoding', b'gzip'), (b'ETag', b'W/"82f-fcT9H0O8kCgiB1lGZYWP2dKPUZ4"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-69f6088e-41e7132f420c7de45b06c356;d6ebedf1-583c-4cf5-8203-6e9d4a7ff014'), (b'RateLimit', b'"api";r=488;t=50'), (b'RateLimit-Policy', b'"fixed window";"api";q=500;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'vary', b'Accept-Encoding'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash'), (b'X-Cache', b'Miss from cloudfront'), (b'Via', b'1.1 2f8bce85b3232f01dc0a9ceec714d90c.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'BLR50-P4'), (b'X-Amz-Cf-Id', b'uVDgkXUtXJ9lvMyBfmRrVTDWygO9sdbVnyTfFIpcvMd_EHL-3Umf0A==')])
+[2026-05-02 19:52:05] INFO     httpx                     | HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-base/revision/main "HTTP/1.1 200 OK"
+[2026-05-02 19:52:05] DEBUG    httpcore.http11           | receive_response_body.started request=<Request [b'GET']>
+[2026-05-02 19:52:05] DEBUG    httpcore.http11           | receive_response_body.complete
+[2026-05-02 19:52:05] DEBUG    httpcore.http11           | response_closed.started
+[2026-05-02 19:52:05] DEBUG    httpcore.http11           | response_closed.complete
+[2026-05-02 19:52:06] INFO     stt.whisper_engine        | Whisper model ready
+[2026-05-02 19:52:06] INFO     brain.memory              | Memory loaded from C:\New folder\B2\jarvis\data\memory.json
+[2026-05-02 19:52:07] INFO     brain.llm_router          | OpenAI client initialised (model=gpt-4o-mini)
+[2026-05-02 19:52:07] INFO     jarvis.main               | All subsystems ready
+[2026-05-02 19:52:07] DEBUG    asyncio                   | Using proactor: IocpProactor
+[2026-05-02 19:52:07] INFO     audio.recorder            | Using microphone: Headset (Boult Audio Airbass Ha
+[2026-05-02 19:52:07] INFO     audio.recorder            | Microphone recording started  (16000 Hz, chunk=480)
+[2026-05-02 19:52:07] INFO     jarvis.main               | [MIC] Jarvis is online. Say "hey jarvis" to begin.
+[2026-05-02 19:52:12] INFO     faster_whisper            | Processing audio with duration 00:02.460
+[2026-05-02 19:52:12] INFO     faster_whisper            | VAD filter removed 00:00.000 of audio
+[2026-05-02 19:52:12] DEBUG    faster_whisper            | VAD filter kept the following audio segments: [00:00.000 -> 00:02.460]
+[2026-05-02 19:52:12] DEBUG    faster_whisper            | Processing segment at 00:00.000
+[2026-05-02 19:52:14] INFO     stt.whisper_engine        | STT -> "Hey Derbys!"  (2.5s audio, lang_prob=1.00)
+[2026-05-02 19:52:22] INFO     faster_whisper            | Processing audio with duration 00:02.820
+[2026-05-02 19:52:22] INFO     faster_whisper            | VAD filter removed 00:00.000 of audio
+[2026-05-02 19:52:22] DEBUG    faster_whisper            | VAD filter kept the following audio segments: [00:00.000 -> 00:02.820]
+[2026-05-02 19:52:22] DEBUG    faster_whisper            | Processing segment at 00:00.000
+[2026-05-02 19:52:24] INFO     stt.whisper_engine        | STT -> "open your door."  (2.8s audio, lang_prob=1.00)
+[2026-05-02 19:52:28] INFO     faster_whisper            | Processing audio with duration 00:02.070
+[2026-05-02 19:52:28] INFO     faster_whisper            | VAD filter removed 00:02.070 of audio
+[2026-05-02 19:52:28] DEBUG    faster_whisper            | VAD filter kept the following audio segments: 
+[2026-05-02 19:52:33] INFO     faster_whisper            | Processing audio with duration 00:02.370
+[2026-05-02 19:52:33] INFO     faster_whisper            | VAD filter removed 00:00.000 of audio
+[2026-05-02 19:52:33] DEBUG    faster_whisper            | VAD filter kept the following audio segments: [00:00.000 -> 00:02.370]
+[2026-05-02 19:52:33] DEBUG    faster_whisper            | Processing segment at 00:00.000
+[2026-05-02 19:52:35] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.0 (-1.272455 < -1.000000)
+[2026-05-02 19:52:35] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.2 (-1.283484 < -1.000000)
+[2026-05-02 19:52:36] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.4 (-1.283484 < -1.000000)
+[2026-05-02 19:52:37] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.6 (-1.283484 < -1.000000)
+[2026-05-02 19:52:37] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.8 (-1.222500 < -1.000000)
+[2026-05-02 19:52:38] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 1.0 (-3.272007 < -1.000000)
+[2026-05-02 19:52:38] DEBUG    faster_whisper            | Reset prompt. prompt_reset_on_temperature threshold is met 1.000000 > 0.500000
+[2026-05-02 19:52:38] INFO     stt.whisper_engine        | STT -> "Are you nervous?"  (2.4s audio, lang_prob=1.00)
+[2026-05-02 19:52:38] INFO     faster_whisper            | Processing audio with duration 00:03.120
+[2026-05-02 19:52:38] INFO     faster_whisper            | VAD filter removed 00:00.000 of audio
+[2026-05-02 19:52:38] DEBUG    faster_whisper            | VAD filter kept the following audio segments: [00:00.000 -> 00:03.120]
+[2026-05-02 19:52:38] DEBUG    faster_whisper            | Processing segment at 00:00.000
+[2026-05-02 19:52:40] INFO     stt.whisper_engine        | STT -> "Open file explorer."  (3.1s audio, lang_prob=1.00)
+[2026-05-02 19:52:42] INFO     faster_whisper            | Processing audio with duration 00:01.950
+[2026-05-02 19:52:42] INFO     faster_whisper            | VAD filter removed 00:00.000 of audio
+[2026-05-02 19:52:42] DEBUG    faster_whisper            | VAD filter kept the following audio segments: [00:00.000 -> 00:01.950]
+[2026-05-02 19:52:42] DEBUG    faster_whisper            | Processing segment at 00:00.000
+[2026-05-02 19:52:44] DEBUG    faster_whisper            | Log probability threshold is not met with temperature 0.0 (-1.039629 < -1.000000)
+[2026-05-02 19:52:45] INFO     stt.whisper_engine        | STT -> "Sorry."  (1.9s audio, lang_prob=1.00)
+[2026-05-02 19:52:56] INFO     jarvis.main               | KeyboardInterrupt — exiting
+[2026-05-02 19:52:57] DEBUG    httpcore.connection       | close.started
+[2026-05-02 19:52:57] DEBUG    httpcore.connection       | close.complete
