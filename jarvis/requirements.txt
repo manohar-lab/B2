@@ -1,0 +1,22 @@
+# Jarvis Voice Assistant - Python Dependencies
+
+# Audio I/O
+PyAudio>=0.2.14
+pygame>=2.5.0
+
+# Voice Activity Detection
+# webrtcvad>=2.0.10 (optional, requires C++ build tools on Windows)
+
+# Speech-to-Text (local)
+faster-whisper>=1.0.0
+numpy>=1.24.0
+
+# Text-to-Speech
+edge-tts>=6.1.0
+
+# LLM (cloud)
+openai>=1.30.0
+httpx>=0.27.0
+
+# Configuration
+python-dotenv>=1.0.0

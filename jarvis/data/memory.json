@@ -1,0 +1,38 @@
+{
+  "user_profile": {},
+  "preferences": {},
+  "conversations": [
+    {
+      "role": "user",
+      "content": "."
+    },
+    {
+      "role": "assistant",
+      "content": "I'm unable to process that request at the moment."
+    },
+    {
+      "role": "user",
+      "content": ". hey jarvis."
+    },
+    {
+      "role": "assistant",
+      "content": "I'm unable to process that request at the moment."
+    },
+    {
+      "role": "user",
+      "content": "Hey Jarvis, open your door."
+    },
+    {
+      "role": "assistant",
+      "content": "I'm unable to process that request at the moment."
+    },
+    {
+      "role": "user",
+      "content": "open file manager."
+    },
+    {
+      "role": "assistant",
+      "content": "I'm unable to process that request at the moment."
+    }
+  ]
+}
